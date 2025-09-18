@@ -1,0 +1,32 @@
+# Env
+python-dotenv==1.0.1
+
+# Database
+psycopg2-binary==2.9.10
+SQLAlchemy==2.0.37
+asyncpg==0.30.0
+
+# File Storage
+boto3==1.36.2
+
+# Image Processing
+pytesseract==0.3.13
+pdf2image==1.17.0
+pillow==11.1.0
+PyPDF2==3.0.1
+
+aiofiles==23.2.1
+
+# Model
+openai==1.59.9
+langchain==0.3.15
+langgraph==0.2.66
+langchain-community==0.3.15
+langchain-core==0.3.31
+langchain-openai==0.3.1
+
+# Cloud Services
+azure-identity==1.19.0  
+
+# Testing
+pytest==7.4.0
